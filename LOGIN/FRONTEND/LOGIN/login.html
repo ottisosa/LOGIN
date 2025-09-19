@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOG IN</title>
+    <link rel="stylesheet" href="login.css">    <!-- PARA VINCULAR CSS -->
+    <script src="login.js"></script>   <!-- PARA VINCULAR EL JAVASCRIPT -->
+</head>
+<body>
+    
+    <div>
+
+        <form id="formulario">
+            <!--CONECTA EL FRONTEND (HTML) CON EL BACKEND (PHP)-->
+
+
+
+            <label for=""> Usuario: </label> <!--EL TEXTO QUE APARECE PARA EL TEXTBOX -->
+
+            <input type="text" name="user" required> <!--TEXTBOX PARA LLENAR CON LOS DATOS A ENVIAR A EL BACKEND-->
+
+            <br> <!--SIRVE PARA SALTAR DE LINEA... COMO UN ENTER-->
+            <br>
+
+            <label for=""> Contraseña: </label>
+            <input type="password" name="password" required>   <!--REQUIRED ES PARA QUE SALTE UN AVISO SI EL CAMPO ESTA VACIO AL TOCAR EL BOTON-->
+
+            <br>
+            <br>
+
+            <button type="submit">ingresar</button>      <!--BOTON PARA ENVIAR LOS DATOS INGRESADOS AL BACKEND DESDE EL FRONTEND-->  
+            <button onclick="window.location.href='../REGISTRO/registro.html'">Registrarse</button>  <!--BOTON PARA IR A EL OTRO HTML PARA REGISTRARSE-->
+
+            
+            
+        </form>
+
+    </div>
+    
+</body>
+</html>

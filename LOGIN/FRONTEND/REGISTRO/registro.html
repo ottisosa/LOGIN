@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRO</title>
+    <link rel="stylesheet" href="registro.css">
+    <script src="registro.js" ></script>
+</head>
+<body>
+
+    <div>
+
+        <form id="formReg">
+            
+            <label for="">Nuevo Usuario: </label> <!--EL TEXTO QUE APARECE PARA EL TEXTBOX -->
+
+            <input type="text" name="user" required> <!--TEXTBOX PARA LLENAR CON LOS DATOS A ENVIAR A EL BACKEND-->
+
+            <br> <!--SIRVE PARA SALTAR DE LINEA... COMO UN ENTER-->
+            <br>
+
+            <label for="">Nueva Contraseña: </label>
+            <input type="password" name="password" required>
+
+            <br>
+            <br>
+
+            <button type="submit">Crear Usuario</button>      <!--BOTON PARA ENVIAR LOS DATOS INGRESADOS AL BACKEND DESDE EL FRONTEND-->
+            <button onclick="window.location.href='../LOGIN/login.html'"> Volver</button>  <!--BOTON PARA VOLER-->
+
+
+        </form>
+
+    </div>
+
+    
+</body>
+</html>
